@@ -54,7 +54,7 @@ const start = async () =>{
     try{
         await connectDB();
         app.listen(PORT, ()=>
-        console.log(`TTP CRM API running on http://localhost:${PORT}`)
+        console.log(`AI CRM API running on http://localhost:${PORT}`)
     );
     } catch(err){
         console.error("Failed to start server",err.message);
