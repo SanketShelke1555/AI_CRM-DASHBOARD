@@ -23,14 +23,13 @@ if(process.env.NODE_ENV !== "production") app.use(morgan("dev"));
 
             //Routes
 app.get("/api/health", (req,res)=>
-res.json({ success: true, status: "ok", services:"TTP CRM API"})
+res.json({ success: true, status: "ok", services:"AI CRM API"})
 );
 
 
             //Error handling
-app.use(errorHandler);
 app.use(notFound);
-
+app.use(errorHandler);
 
 
         //BOOT
